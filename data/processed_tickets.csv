@@ -1,0 +1,28 @@
+ticket_id,subject,description,priority,channel,category,model_text,text_length,word_count,has_urgent_words
+TKT-2001,VPN connection drops frequently,Users on office Wi-Fi lose VPN tunnel every 15 minutes.,high,portal,network,vpn connection drops frequently users on office wi fi lose vpn tunnel every 15 minutes,86,15,0
+TKT-2002,URGENT: Production billing API returning 500 error,Checkout webhook failed with HTTP 500 after latest deploy.,critical,email,backend,urgent production billing api returning 500 error checkout webhook failed with http 500 after latest deploy,107,16,1
+TKT-2003,Password reset link expired,Customer says reset email link shows expired immediately.,low,chat,auth,password reset link expired customer says reset email link shows expired immediately,84,12,0
+TKT-2004,Dashboard chart not loading,Analytics page spins forever on Chrome after cache clear.,medium,portal,frontend,dashboard chart not loading analytics page spins forever on chrome after cache clear,84,13,0
+TKT-2005,Database backup job failed,Nightly snapshot script threw timeout error on primary DB.,high,email,database,database backup job failed nightly snapshot script threw timeout error on primary db,84,13,1
+TKT-2006,Cannot export CSV report,Clicking export button downloads an empty file.,medium,portal,frontend,cannot export csv report clicking export button downloads an empty file,71,11,0
+TKT-2007,SSO login loop on mobile,Android app redirects back to login screen repeatedly.,high,chat,auth,sso login loop on mobile android app redirects back to login screen repeatedly,78,13,0
+TKT-2008,ASAP: Email notifications delayed,Support alert emails arriving 40 minutes late.,high,email,messaging,asap email notifications delayed support alert emails arriving 40 minutes late,78,11,1
+TKT-2009,Typo on invoice PDF header,Company GST label shows duplicate colon on PDF.,low,portal,billing,typo on invoice pdf header company gst label shows duplicate colon on pdf,73,13,0
+TKT-2010,Staging server is down,Staging environment unreachable with connection refused.,critical,chat,cloud,staging server is down staging environment unreachable with connection refused,78,10,1
+TKT-2011,Search bar ignores special characters,Searching C++ or .NET returns zero results.,medium,portal,search,search bar ignores special characters searching c or net returns zero results,77,12,0
+TKT-2012,Webhook signature mismatch,Partner payloads failing HMAC verification intermittently.,high,email,integrations,webhook signature mismatch partner payloads failing hmac verification intermittently,84,9,0
+TKT-2013,Dark mode toggle resets on refresh,UI theme reverts to light mode after page reload.,low,chat,frontend,dark mode toggle resets on refresh ui theme reverts to light mode after page reload,83,15,0
+TKT-2014,API rate limit too strict for batch sync,Bulk import hits 429 error around 120 requests.,medium,portal,backend,api rate limit too strict for batch sync bulk import hits 429 error around 120 requests,87,16,1
+TKT-2016,Permission denied on shared folder,New joiner cannot open team drive folder.,medium,portal,access,permission denied on shared folder new joiner cannot open team drive folder,75,12,0
+TKT-2017,Error code E-409 during invoice approval,Approving duplicate PO number throws conflict error.,high,email,billing,error code e 409 during invoice approval approving duplicate po number throws conflict error,92,14,1
+TKT-2018,Slow query on ticket search page,Filtering tickets by date range takes over 8 seconds.,medium,portal,database,slow query on ticket search page filtering tickets by date range takes over 8 seconds,85,15,0
+TKT-2019,Chat widget overlapping mobile footer,Live chat icon blocks submit button on small screens.,low,chat,frontend,chat widget overlapping mobile footer live chat icon blocks submit button on small screens,90,14,0
+TKT-2020,SSL certificate renewal reminder,"Staging TLS cert expires in 7 days, need renewal.",medium,email,cloud,ssl certificate renewal reminder staging tls cert expires in 7 days need renewal,80,13,0
+TKT-2021,2FA OTP code not arriving via SMS,Users report missing verification SMS on carrier A.,high,chat,auth,2fa otp code not arriving via sms users report missing verification sms on carrier a,84,15,0
+TKT-2022,Issue with bulk user upload template,Sample Excel template has outdated role column.,medium,portal,onboarding,issue with bulk user upload template sample excel template has outdated role column,83,13,1
+TKT-2023,Container memory spike under load,Worker pod restarts when processing large PDFs.,critical,email,cloud,container memory spike under load worker pod restarts when processing large pdfs,80,12,0
+TKT-2024,Wrong timezone shown in audit logs,Timestamps display UTC instead of local IST offset.,low,portal,backend,wrong timezone shown in audit logs timestamps display utc instead of local ist offset,85,14,0
+TKT-2025,Cannot attach files larger than 10MB,Upload drops silently when file size exceeds 10MB.,medium,chat,storage,cannot attach files larger than 10mb upload drops silently when file size exceeds 10mb,86,14,0
+TKT-2026,Scheduled report job skipped today,Morning digest did not run at 08:00 AM.,high,email,automation,scheduled report job skipped today morning digest did not run at 08 00 am,73,14,0
+TKT-2027,Broken link in help center article,Guide on API keys points to old documentation URL.,low,portal,docs,broken link in help center article guide on api keys points to old documentation url,84,15,0
+TKT-2028,Token refresh fails after idle timeout,Session expires abruptly while drafting long reply.,medium,chat,auth,token refresh fails after idle timeout session expires abruptly while drafting long reply,89,13,0

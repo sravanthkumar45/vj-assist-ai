@@ -1,0 +1,29 @@
+ticket_id,subject,description,priority,channel,category
+TKT-2001,VPN connection drops frequently,"Users on office Wi-Fi lose VPN tunnel every 15 minutes.",high,portal,network
+TKT-2002,URGENT: Production billing API returning 500 error,"Checkout webhook failed with HTTP 500 after latest deploy.",critical,email,backend
+TKT-2003,Password reset link expired,"Customer says reset email link shows expired immediately.",low,chat,auth
+TKT-2004,Dashboard chart not loading,"Analytics page spins forever on Chrome after cache clear.",medium,portal,frontend
+TKT-2005,Database backup job failed,"Nightly snapshot script threw timeout error on primary DB.",high,email,database
+TKT-2006,Cannot export CSV report,"Clicking export button downloads an empty file.",medium,portal,frontend
+TKT-2007,SSO login loop on mobile,"Android app redirects back to login screen repeatedly.",high,chat,auth
+TKT-2008,ASAP: Email notifications delayed,"Support alert emails arriving 40 minutes late.",high,email,messaging
+TKT-2009,Typo on invoice PDF header,"Company GST label shows duplicate colon on PDF.",low,portal,billing
+TKT-2010,Staging server is down,"Staging environment unreachable with connection refused.",critical,chat,cloud
+TKT-2011,Search bar ignores special characters,"Searching C++ or .NET returns zero results.",medium,portal,search
+TKT-2012,Webhook signature mismatch,"Partner payloads failing HMAC verification intermittently.",high,email,integrations
+TKT-2013,Dark mode toggle resets on refresh,"UI theme reverts to light mode after page reload.",low,chat,frontend
+TKT-2014,API rate limit too strict for batch sync,"Bulk import hits 429 error around 120 requests.",medium,portal,backend
+TKT-2015,  ,"   ",medium,email,general
+TKT-2016,Permission denied on shared folder,"New joiner cannot open team drive folder.",medium,portal,access
+TKT-2017,Error code E-409 during invoice approval,"Approving duplicate PO number throws conflict error.",high,email,billing
+TKT-2018,Slow query on ticket search page,"Filtering tickets by date range takes over 8 seconds.",medium,portal,database
+TKT-2019,Chat widget overlapping mobile footer,"Live chat icon blocks submit button on small screens.",low,chat,frontend
+TKT-2020,SSL certificate renewal reminder,"Staging TLS cert expires in 7 days, need renewal.",medium,email,cloud
+TKT-2021,2FA OTP code not arriving via SMS,"Users report missing verification SMS on carrier A.",high,chat,auth
+TKT-2022,Issue with bulk user upload template,"Sample Excel template has outdated role column.",medium,portal,onboarding
+TKT-2023,Container memory spike under load,"Worker pod restarts when processing large PDFs.",critical,email,cloud
+TKT-2024,Wrong timezone shown in audit logs,"Timestamps display UTC instead of local IST offset.",low,portal,backend
+TKT-2025,Cannot attach files larger than 10MB,"Upload drops silently when file size exceeds 10MB.",medium,chat,storage
+TKT-2026,Scheduled report job skipped today,"Morning digest did not run at 08:00 AM.",high,email,automation
+TKT-2027,Broken link in help center article,"Guide on API keys points to old documentation URL.",low,portal,docs
+TKT-2028,Token refresh fails after idle timeout,"Session expires abruptly while drafting long reply.",medium,chat,auth

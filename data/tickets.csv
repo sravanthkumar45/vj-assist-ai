@@ -1,0 +1,29 @@
+ticket_id,customer_name,product,issue_text,priority,category,status,created_at
+TKT-1001,Aarav Sharma,Client Web Portal,Users are getting a 502 Bad Gateway error when logging in after the latest release.,High,Bug,Open,2026-11-28 09:15:00
+TKT-1002,Priya Nair,Cloud Sync Engine,Automated nightly backups to AWS S3 failed due to an expired IAM token.,Critical,Infrastructure,In Progress,2026-11-28 10:02:00
+TKT-1003,Rohan Verma,HR Internal Tool,Need to add a new column for employee blood group in the onboarding export CSV.,Low,Feature Request,Open,2026-11-28 11:30:00
+TKT-1004,Sneha Reddy,Billing Dashboard,Invoice PDF generation is taking more than 45 seconds for accounts with 500+ items.,Medium,Performance,Open,2026-11-28 13:10:00
+TKT-1005,Vikram Malhotra,Client Web Portal,Password reset email links are landing in spam folders for corporate Outlook users.,Medium,Configuration,Resolved,2026-11-28 14:45:00
+TKT-1006,Ananya Iyer,Inventory Tracker,Barcode scanner input freezes the browser tab on Chrome version 130.,High,Bug,In Progress,2026-11-28 16:20:00
+TKT-1007,Karthik Menon,Cloud Sync Engine,Requesting read-only API access keys for our staging environment database.,Low,Access Request,Open,2026-11-29 08:50:00
+TKT-1008,Meera Joshi,Billing Dashboard,GST calculation is off by 1 paisa on multi-currency invoices converted from USD.,High,Bug,Open,2026-11-29 09:40:00
+TKT-1009,Siddharth Rao,HR Internal Tool,Leave approval notifications are not triggering on Slack for the engineering team.,Medium,Integration,Open,2026-11-29 11:05:00
+TKT-1010,Neha Kapoor,Client Web Portal,Production database CPU utilization spiked to 98% during flash sale traffic.,Critical,Infrastructure,Resolved,2026-11-29 12:30:00
+TKT-1011,Arjun Das,Inventory Tracker,Please provide documentation on how to bulk-import warehouse stock via JSON API.,Low,Documentation,Closed,2026-11-29 14:15:00
+TKT-1012,Divya Pillai,Client Web Portal,Profile picture upload fails silently when the image size exceeds 2MB.,Low,Bug,Open,2026-11-29 15:50:00
+TKT-1013,Manish Tiwari,Cloud Sync Engine,SSL certificate for api.vijaycloud.internal expires in 3 days and needs auto-renewal.,High,Security,In Progress,2026-11-30 09:00:00
+TKT-1014,Kavita Deshmukh,HR Internal Tool,Unable to deactivate contractor accounts whose contracts ended yesterday.,Medium,Access Request,Open,2026-11-30 10:25:00
+TKT-1015,Rahul Kulkarni,Billing Dashboard,Export to Excel button throws a 500 Internal Server Error on Firefox.,High,Bug,Open,2026-11-30 11:45:00
+TKT-1016,Pooja Hegde,Client Web Portal,Dark mode toggle does not persist across page refreshes on mobile Safari.,Low,UI/UX,Open,2026-11-30 13:20:00
+TKT-1017,Nitin Gadkari,Cloud Sync Engine,Webhook payload delivery is delayed by up to 15 minutes during peak hours.,Medium,Performance,In Progress,2026-11-30 15:10:00
+TKT-1018,Swati Mishra,Inventory Tracker,Two warehouse managers editing the same SKU simultaneously overwrites stock counts.,High,Bug,Open,2026-12-01 09:30:00
+TKT-1019,Abhishek Jain,HR Internal Tool,Can we add a monthly attendance summary chart on the manager home screen?,Low,Feature Request,Open,2026-12-01 11:00:00
+TKT-1020,Deepika Nambiar,Billing Dashboard,Payment gateway callback is failing with signature verification mismatch in production.,Critical,Bug,In Progress,2026-12-01 12:15:00
+TKT-1021,Suresh Babu,Client Web Portal,Search autocomplete dropdown overlaps with the top navigation bar on 13-inch laptops.,Low,UI/UX,Resolved,2026-12-01 14:40:00
+TKT-1022,Tarun Chatterjee,Cloud Sync Engine,Docker container memory leak observed in worker nodes after 48 hours of uptime.,High,Infrastructure,Open,2026-12-01 16:05:00
+TKT-1023,Lakshmi Narayanan,Inventory Tracker,Low-stock threshold email alerts are being sent twice for the same item.,Medium,Bug,Open,2026-12-02 09:10:00
+TKT-1024,Harishankar V,HR Internal Tool,SSO login via Azure AD redirects to a blank white screen for new hires.,Critical,Security,Open,2026-12-02 10:35:00
+TKT-1025,Shruti Saxena,Billing Dashboard,Need custom date range filter added to the tax reconciliation report.,Medium,Feature Request,Open,2026-12-02 12:50:00
+TKT-1026,Gaurav Sethi,Client Web Portal,Session timeout is logging users out after 5 minutes instead of the configured 30 minutes.,Medium,Configuration,In Progress,2026-12-02 14:20:00
+TKT-1027,Anjali Menon,Cloud Sync Engine,Need assistance configuring VPC peering between our analytics cluster and production DB.,Medium,Infrastructure,Open,2026-12-03 10:00:00
+TKT-1028,Prashanth K,Inventory Tracker,API rate limit of 60 requests per minute is blocking our ERP sync script.,High,Performance,Open,2026-12-03 11:45:00

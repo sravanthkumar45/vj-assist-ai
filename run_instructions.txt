@@ -1,0 +1,17 @@
+VJ Assist AI - Day 3 Run Instructions
+=====================================
+
+1. Activate virtual environment:
+   .\.venv\Scripts\Activate.ps1
+
+2. Generate processed dataset (Day 2):
+   python preprocess.py
+
+3. Train baseline classifier and save artifacts:
+   python train_model.py
+
+4. Start FastAPI prediction server:
+   uvicorn predict_app:app --reload
+
+5. Test POST /predict in a second terminal (or open http://127.0.0.1:8000/docs):
+   python test_predict.py

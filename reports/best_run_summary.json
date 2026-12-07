@@ -1,0 +1,67 @@
+{
+  "best_run": {
+    "run_id": "run_a79db4ac",
+    "timestamp": "2026-12-07T08:11:58.724753+00:00",
+    "algorithm": "LogisticRegression",
+    "dataset_size": 27,
+    "train_test_split": {
+      "train_rows": 21,
+      "test_rows": 6
+    },
+    "preprocessing_summary": "Lowercase, punctuation removal, whitespace normalization, TF-IDF unigrams+bigrams",
+    "confidence_threshold": 0.6,
+    "metrics": {
+      "accuracy": 0.0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "sample_count": 6,
+      "avg_max_confidence": 0.1894
+    },
+    "notes": "LogisticRegression baseline"
+  },
+  "ranked_runs": [
+    {
+      "run_id": "run_a79db4ac",
+      "timestamp": "2026-12-07T08:11:58.724753+00:00",
+      "algorithm": "LogisticRegression",
+      "dataset_size": 27,
+      "train_test_split": {
+        "train_rows": 21,
+        "test_rows": 6
+      },
+      "preprocessing_summary": "Lowercase, punctuation removal, whitespace normalization, TF-IDF unigrams+bigrams",
+      "confidence_threshold": 0.6,
+      "metrics": {
+        "accuracy": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "macro_f1": 0.0,
+        "sample_count": 6,
+        "avg_max_confidence": 0.1894
+      },
+      "notes": "LogisticRegression baseline"
+    },
+    {
+      "run_id": "run_198b418c",
+      "timestamp": "2026-12-07T08:12:01.594313+00:00",
+      "algorithm": "MultinomialNB",
+      "dataset_size": 27,
+      "train_test_split": {
+        "train_rows": 21,
+        "test_rows": 6
+      },
+      "preprocessing_summary": "Lowercase, punctuation removal, whitespace normalization, TF-IDF unigrams+bigrams",
+      "confidence_threshold": 0.6,
+      "metrics": {
+        "accuracy": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "macro_f1": 0.0,
+        "sample_count": 6,
+        "avg_max_confidence": 0.1941
+      },
+      "notes": "MultinomialNB comparison"
+    }
+  ]
+}

@@ -1,13 +1,17 @@
 """
-VJ Assist AI - Day 3 Ticket Classification API
-==============================================
-1. Train the baseline model and save artifacts:
-       python train_model.py
+VJ Assist AI - Smart Support Ticket Classifier API (Day 3 & Day 4)
+==================================================================
+1. Train & evaluate baseline runs:
+       python train_model.py --model logreg --notes "Baseline LogisticRegression"
+       python train_model.py --model nb --notes "Comparison MultinomialNB"
 
-2. Start the FastAPI server:
+2. Compare logged runs by Macro F1:
+       python compare_runs.py
+
+3. Start FastAPI server:
        uvicorn predict_app:app --reload
 
-3. Test POST /predict using the test script:
+4. Test POST /predict (clear & vague tickets):
        python test_predict.py
 """
 
@@ -17,6 +21,7 @@ from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from model.predict import (
+    DEFAULT_REVIEW_THRESHOLD,
     EmptyTicketTextError,
     ModelArtifactError,
     predict_ticket_category,
@@ -35,23 +40,29 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
         status_code=422,
         content={
             "error": "Invalid request payload",
-            "details": "Request body must be valid JSON containing a 'text' string field.",
+            "details": "Request body must be valid JSON containing a non-empty 'text' string field.",
         },
     )
 
 
 @app.get("/health")
 def health_check() -> dict:
-    return {"status": "ok", "service": "vj-assist-ai-classifier"}
+    return {
+        "status": "ok",
+        "service": "vj-assist-ai-classifier",
+        "manual_review_threshold": DEFAULT_REVIEW_THRESHOLD,
+    }
 
 
 @app.post("/predict")
 def predict_endpoint(payload: TicketPredictRequest) -> dict:
     try:
-        result = predict_ticket_category(payload.text)
+        result = predict_ticket_category(payload.text, threshold=DEFAULT_REVIEW_THRESHOLD)
         return {
+            "predicted_label": result["predicted_label"],
             "predicted_category": result["predicted_category"],
             "confidence": result["confidence"],
+            "manual_review": result["manual_review"],
             "probabilities": result["probabilities"],
         }
     except EmptyTicketTextError as exc:

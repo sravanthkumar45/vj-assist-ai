@@ -5,10 +5,10 @@ import urllib.request
 URL = "http://127.0.0.1:8000/predict"
 
 SAMPLE_TICKETS = [
-    {"text": "URGENT: Production billing API returning 500 error on checkout"},
-    {"text": "Password reset link expired and user cannot log in"},
-    {"text": "VPN tunnel drops every 15 minutes on office Wi-Fi"},
-    {"text": "Need license upgrade quote for 25 new support agents"},
+    {"text": "URGENT: Invoice charge doubled on billing statement"},
+    {"text": "Cannot log in to account, password reset email not arriving"},
+    {"text": "Server outage and API timeout on production cluster"},
+    {"text": "Need help with something today"},
     {"text": "   "},
 ]
 

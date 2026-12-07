@@ -5,6 +5,7 @@ from typing import Any
 
 MODEL_PATH = Path("artifacts/trained_model.pkl")
 VECTORIZER_PATH = Path("artifacts/vectorizer.pkl")
+DEFAULT_REVIEW_THRESHOLD = 0.60
 
 _CACHED_MODEL: Any = None
 _CACHED_VECTORIZER: Any = None
@@ -52,7 +53,10 @@ def load_artifacts(
     return _CACHED_MODEL, _CACHED_VECTORIZER
 
 
-def predict_ticket_category(text: str) -> dict[str, Any]:
+def predict_ticket_category(
+    text: str,
+    threshold: float = DEFAULT_REVIEW_THRESHOLD,
+) -> dict[str, Any]:
     normalized = clean_input_text(text)
     if not normalized:
         raise EmptyTicketTextError("Ticket text cannot be empty or whitespace-only.")
@@ -69,9 +73,14 @@ def predict_ticket_category(text: str) -> dict[str, Any]:
         probabilities = {cls: round(float(p), 4) for cls, p in zip(classes, probs)}
         confidence = round(float(max(probs)), 4)
 
+    manual_review = bool(confidence < threshold)
+
     return {
+        "predicted_label": predicted_label,
         "predicted_category": predicted_label,
         "confidence": confidence,
+        "manual_review": manual_review,
+        "review_threshold": threshold,
         "probabilities": probabilities,
         "cleaned_text": normalized,
     }

@@ -1,26 +1,21 @@
-VJ Assist AI - Day 4 Run Instructions (and Day 5 Handoff)
-==========================================================
+VJ Assist AI - Day 5 Run Instructions
+=====================================
 
 1. Activate virtual environment:
    .\.venv\Scripts\Activate.ps1
 
-2. Preprocess Day 2 tickets (if needed):
-   python preprocess.py
+2. Train model (if artifacts/ is missing):
+   python train_model.py --model logreg --notes "Day 5 baseline"
 
-3. Run multiple training & evaluation experiments:
-   python train_model.py --model logreg --notes "Day 4 LogisticRegression baseline"
-   python train_model.py --model nb --notes "Day 4 MultinomialNB comparison"
-
-4. Compare runs and pick the best model by Macro F1:
-   python compare_runs.py
-
-5. Start FastAPI prediction server:
+3. Start FastAPI server:
    uvicorn predict_app:app --reload
 
-6. Test POST /predict (clear tickets, vague ticket for manual_review, and empty text):
+4. Run API tests (/predict, /feedback, /analysis/summary) in a second terminal:
    python test_predict.py
 
-Day 5 Handoff Notes:
-- Evaluation metrics and confusion matrix are saved in reports/metrics_latest.json and reports/confusion_matrix.json.
-- Experiment history is tracked in reports/experiments.json.
-- POST /predict returns predicted_label, confidence, and manual_review (true when confidence < 0.60).
+5. Open browser views:
+   - Swagger UI: http://127.0.0.1:8000/docs
+   - Dashboard : http://127.0.0.1:8000/dashboard
+
+Feedback Log Location:
+- data/feedback_log.csv

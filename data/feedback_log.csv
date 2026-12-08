@@ -1,0 +1,4 @@
+timestamp,ticket_text,predicted_label,confidence,corrected_label,reviewer_notes,review_required
+2026-12-08T15:15:16.122479+00:00,VPN tunnel drops every 15 minutes on office Wi-Fi,network,0.42,infrastructure,Routed to infra team,True
+2026-12-08T15:15:16.125449+00:00,Need help with something,general,0.28,,Vague ticket flagged for manual triage,True
+2026-12-08T15:15:16.128754+00:00,Password reset link expired on user portal,access,0.51,access,Prediction was accurate,True
